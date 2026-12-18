@@ -5,8 +5,8 @@ Independent Stackline maintenance of `parse-json@6.0.2`. Original authors, licen
 ## Install and migrate
 
 ```sh
-npm install @stackline/parse-json@1.0.4
-npm install parse-json@npm:@stackline/parse-json@1.0.4
+npm install @stackline/parse-json@1.0.5
+npm install parse-json@npm:@stackline/parse-json@1.0.5
 ```
 
 The second form retains the historical dependency key and imports. The release version is independent from the upstream API version. Embedded upstream version strings stay unchanged unless a documented source rebuild requires otherwise.
